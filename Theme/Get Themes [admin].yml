@@ -1,0 +1,33 @@
+info:
+  name: Get Themes [admin]
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/themes"
+  params:
+    - name: page
+      value: "1"
+      type: query
+    - name: per_page
+      value: "10"
+      type: query
+    - name: search
+      value: ""
+      type: query
+      disabled: true
+    - name: tag
+      value: dark-luxury
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{% response 'body', 'req_8da7cf009b83438e894cab4a2432b243', 'b64::JC5kYXRhLnRva2Vucy5hY2Nlc3NfdG9rZW4=::46b', 'never', 60 %}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

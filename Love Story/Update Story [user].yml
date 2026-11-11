@@ -1,0 +1,36 @@
+info:
+  name: Update Story [user]
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/stories/:id"
+  headers:
+    - name: Content-Type
+      value: application/json
+  params:
+    - name: id
+      value: 6cf29db6-1398-4023-b45b-8677fac9478c
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+      	"title": "Bab 1",
+      	"story": "Lorem ipsum sit dolor amet",
+      	"story_date": null,
+      	"date_label": "Pertemuan Pertama",
+      	"image_url": "placeholder.png",
+      	"sort_order": 1
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTM2MTUxNzgsIm5iZiI6MTc5MzYxNDI3OCwiaWF0IjoxNzkzNjE0Mjc4LCJqdGkiOiI2YmM0ZjM5NzNlMjM0MTQzY2E3MGY0N2EzYzg1MGMyMiJ9.SNQBtyEJf8IBV1s-Wpz0190EPJX4rbr6xvBjx22HNaI
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,29 @@
+info:
+  name: Create Wish [public]
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/public/wishes"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+      	"slug": "ani-budi",
+      	"guest_name": "Nizar Marifat",
+      	"message": "Semoga samawa!",
+      	"guest_slug": "nizar-marifat",
+      	"status": "attending",
+      	"pax": 1
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

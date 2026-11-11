@@ -1,0 +1,22 @@
+info:
+  name: Delete Gallery [user]
+  type: http
+  seq: 3
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/v1/galleries/:id"
+  params:
+    - name: id
+      value: 6a04a9ce-b804-4122-9ddd-cc26fe6fe1e1
+      type: path
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJleHAiOjE3OTM1MDk5NTIsIm5iZiI6MTc5MzUwOTA1MiwiaWF0IjoxNzkzNTA5MDUyLCJqdGkiOiI5N2M2MTBlOThjZDczODMwZTEwY2E3NTgyNDEzYzRjZCJ9.qYhMOSH9xFQ9x2xC6QIE6FJ01F_-fXQobeS3zlg7H84
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

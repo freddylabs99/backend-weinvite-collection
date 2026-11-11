@@ -1,0 +1,27 @@
+info:
+  name: Place Order [public]
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/public/place-order"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "theme_id": "003b6454-9c89-4355-8ef8-8c39c0c69e8f",
+        "customer_name": "Sri Wahyuni Assami",
+        "email": "sriwahyuniassami@example.com",
+        "whatsapp": "628123456789"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

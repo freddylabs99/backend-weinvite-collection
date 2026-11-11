@@ -1,0 +1,24 @@
+info:
+  name: Refresh [public]
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/auth/refresh"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6InJlZnJlc2giLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiYjFlZjI3OGEtNWVlNC00MzU0LTk3M2ItNGExYTlkNGE2MzVhIiwiZXhwIjoxNzk0Mjc5MTcwLCJuYmYiOjE3OTM2NzQzNzAsImlhdCI6MTc5MzY3NDM3MCwianRpIjoiOWMyM2QzNzc5MTBjYWEyNDM5OWMwYjcxNWRjMTNhNzEifQ.BubcHhxs-Xp4MSY5fOyahWt9Z2pIixwnF-ZEK3snnKI"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,33 @@
+info:
+  name: " Create Story [user]"
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/stories"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "invitation_id": "68ac9a9f-a780-4464-9ce4-2cdf071ec486",
+        "title": "Pertemuan Pertama",
+        "story": "Lorem ipsum sit dolor amet",
+        "story_date": null,
+        "date_label": "string",
+        "image_url": "string",
+        "sort_order": 4
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2Nzc5NDAsIm5iZiI6MTc5MzY3NzA0MCwiaWF0IjoxNzkzNjc3MDQwLCJqdGkiOiI4MjhjZWRiN2JhMmZkZDZkZWE4ZmM4NjNkMGQ0NmE5YyJ9.1MB4ocDtHm1jevMg7Id2j7AccCZwqLKCMimqL8g_QAk
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

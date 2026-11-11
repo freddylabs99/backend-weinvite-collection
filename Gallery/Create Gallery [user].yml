@@ -1,0 +1,30 @@
+info:
+  name: Create Gallery [user]
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/galleries"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "invitation_id": "68ac9a9f-a780-4464-9ce4-2cdf071ec486",
+        "media_type": "image/png",
+        "media_url": "placeholder.png",
+        "sort_order": 6
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2NzQzMjUsIm5iZiI6MTc5MzY3MzQyNSwiaWF0IjoxNzkzNjczNDI1LCJqdGkiOiJlYmFjYjg4ZGFmMGJiY2E5Nzk5NWI2ZTA2NzJlMzhjNCJ9.Qld21HumvRvXVktnNQOMSKWQwOGOYz0wTbmYKn1tnH8
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

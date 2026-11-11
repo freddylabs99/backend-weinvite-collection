@@ -1,0 +1,22 @@
+info:
+  name: Get Guest [user]
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/guests?invitation_id=68ac9a9f-a780-4464-9ce4-2cdf071ec486"
+  params:
+    - name: invitation_id
+      value: 68ac9a9f-a780-4464-9ce4-2cdf071ec486
+      type: query
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2NzUyNzAsIm5iZiI6MTc5MzY3NDM3MCwiaWF0IjoxNzkzNjc0MzcwLCJqdGkiOiJhNTM1ZGM3MzJjYzg3ZGJjMWE4MGY5NTVmMWE2MDlhMyJ9.VptiDdADwuShL03q7taQ-9moK4Zb2ysdFxO7UoLH1nw
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,30 @@
+info:
+  name: Create User [admin]
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/users"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+      	"name": "John Doe",
+      	"email": "john.doe@example.com",
+      	"password": "rahasia123",
+      	"role": "user"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzkyOTk3NzY2LCJuYmYiOjE3OTI5OTY4NjYsImlhdCI6MTc5Mjk5Njg2NiwianRpIjoiZGFhZjZiYTkzOTJiOGFlMWU0ODBjNjU4ZmUyZDE0MWUifQ.OdwBHJ6Uq2oD1IHbBDvgM5n7sOGcjLzpDaq2q4CQebw
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

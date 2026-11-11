@@ -1,0 +1,28 @@
+info:
+  name: Create Guest [user]
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/guests"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "invitation_id": "68ac9a9f-a780-4464-9ce4-2cdf071ec486",
+        "name": "Doni Setiyawan"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2NzUyNzAsIm5iZiI6MTc5MzY3NDM3MCwiaWF0IjoxNzkzNjc0MzcwLCJqdGkiOiJhNTM1ZGM3MzJjYzg3ZGJjMWE4MGY5NTVmMWE2MDlhMyJ9.VptiDdADwuShL03q7taQ-9moK4Zb2ysdFxO7UoLH1nw
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

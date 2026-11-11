@@ -1,0 +1,22 @@
+info:
+  name: Get User by ID [admin, user]
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/users/:id"
+  params:
+    - name: id
+      value: d826f769-8277-4d28-88c0-42183abf6087
+      type: path
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJleHAiOjE3OTM1MTA4NTksIm5iZiI6MTc5MzUwOTk1OSwiaWF0IjoxNzkzNTA5OTU5LCJqdGkiOiJjYzRlZmQ5N2MwOGNhZjA1YThiYjY4ODRmZjUwZTE3ZCJ9.fk7azJ0ISwxtL89IjV75aqsvAsVOfLHzcAh8ERJoZpI
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

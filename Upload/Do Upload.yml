@@ -1,0 +1,48 @@
+info:
+  name: Do Upload
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLnVwbG9hZF91cmw=::46b', 'never', 60 %}"
+  headers:
+    - name: Content-Type
+      value: multipart/form-data
+  body:
+    type: multipart-form
+    data:
+      - name: Content-Type
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy5Db250ZW50LVR5cGU=::46b', 'never', 60 %}"
+      - name: bucket
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy5idWNrZXQ=::46b', 'never', 60 %}"
+      - name: key
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy5rZXk=::46b', 'never', 60 %}"
+      - name: policy
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy5wb2xpY3k=::46b', 'never', 60 %}"
+      - name: x-amz-algorithm
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy54LWFtei1hbGdvcml0aG0=::46b', 'never', 60 %}"
+      - name: x-amz-credential
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy54LWFtei1jcmVkZW50aWFs::46b', 'never', 60 %}"
+      - name: x-amz-date
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy54LWFtei1kYXRl::46b', 'never', 60 %}"
+      - name: x-amz-signature
+        type: text
+        value: "{% response 'body', 'req_d07a94484e3547b5a51503406d212666', 'b64::JC5kYXRhLmZpZWxkcy54LWFtei1zaWduYXR1cmU=::46b', 'never', 60 %}"
+      - name: file
+        type: text
+        value: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

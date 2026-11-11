@@ -1,0 +1,22 @@
+info:
+  name: Delete Guest [user]
+  type: http
+  seq: 2
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/v1/guests/:id"
+  params:
+    - name: id
+      value: 77334903-8ec3-44f1-a2af-9a2d46408064
+      type: path
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJleHAiOjE3OTM1MTA4NTksIm5iZiI6MTc5MzUwOTk1OSwiaWF0IjoxNzkzNTA5OTU5LCJqdGkiOiJjYzRlZmQ5N2MwOGNhZjA1YThiYjY4ODRmZjUwZTE3ZCJ9.fk7azJ0ISwxtL89IjV75aqsvAsVOfLHzcAh8ERJoZpI
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

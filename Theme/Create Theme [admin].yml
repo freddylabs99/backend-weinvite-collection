@@ -1,0 +1,30 @@
+info:
+  name: Create Theme [admin]
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/themes"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+      	"name": "Sage Green Botanical",
+      	"thumbnail_url": "placeholder.png",
+      	"price": 198000,
+      	"tag": "tropical-boho"
+      }
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

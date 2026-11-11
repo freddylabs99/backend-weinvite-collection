@@ -1,0 +1,40 @@
+info:
+  name: Update Invitation [user]
+  type: http
+  seq: 2
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/invitations/:id"
+  headers:
+    - name: Content-Type
+      value: application/json
+  params:
+    - name: id
+      value: 68ac9a9f-a780-4464-9ce4-2cdf071ec486
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "slug": "assami-fredi",
+        "groom_name": "Fredianto",
+        "groom_info": "Putra Pertama dari Bapak Tarijan & Ibu Suginem",
+        "groom_photo_url": "placeholder.png",
+        "bride_name": "Sri Wahyuni Assami",
+        "bride_info": "Putri Bungsu dari Bapak Cari (alm) & Ibu Sukatmi",
+        "bride_photo_url": "placeholder.png",
+        "cover_photo_url": "placeholder.png",
+        "music_url": "placeholder.mp3",
+        "is_published": true
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2ODA3NjksIm5iZiI6MTc5MzY3OTg2OSwiaWF0IjoxNzkzNjc5ODY5LCJqdGkiOiI4ZjkxNjQ5MDZjOTZmNzFmYzkzMGU0M2NlZDIzN2QzNiJ9.dBEGb9NPCcqmDPvMDz7mtv6PCSdMIBIb29SNRUFx5PM
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

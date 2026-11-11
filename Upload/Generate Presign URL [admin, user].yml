@@ -1,0 +1,27 @@
+info:
+  name: Generate Presign URL [admin, user]
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/uploads/presign"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+      	"content_type": "image/png"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTM0NTkxNjQsIm5iZiI6MTc5MzQ1ODI2NCwiaWF0IjoxNzkzNDU4MjY0LCJqdGkiOiI4MmRiNDI4OGU1N2E5NDVhMTEyMTA0NDk2OWY1MTljNSJ9.R_e8cVjY9MPJgAavnZXYuu2BuS6GEW_Z_4c-hDgwtDo
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,34 @@
+info:
+  name: Create Event [user]
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/events"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "invitation_id": "68ac9a9f-a780-4464-9ce4-2cdf071ec486",
+        "name": "Resepsi",
+        "start_time": "2027-10-04T09:00:00+07:00",
+        "end_time": "2027-10-04T14:00:00+07:00",
+        "location_name": "Gedung Serbaguna Mampang Prapatan",
+        "location_address": "Jl. Mampang Prapatan No.24",
+        "location_url": "https://maps.app.goo.gl/tJ6NaD2XnGK6T4zz5",
+        "sort_order": 2
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2NzQzMjUsIm5iZiI6MTc5MzY3MzQyNSwiaWF0IjoxNzkzNjczNDI1LCJqdGkiOiJlYmFjYjg4ZGFmMGJiY2E5Nzk5NWI2ZTA2NzJlMzhjNCJ9.Qld21HumvRvXVktnNQOMSKWQwOGOYz0wTbmYKn1tnH8
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

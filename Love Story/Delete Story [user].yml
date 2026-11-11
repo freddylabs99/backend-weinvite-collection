@@ -1,0 +1,22 @@
+info:
+  name: Delete Story [user]
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/v1/stories/:id"
+  params:
+    - name: id
+      value: 6cf29db6-1398-4023-b45b-8677fac9478c
+      type: path
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTM2MTUxNzgsIm5iZiI6MTc5MzYxNDI3OCwiaWF0IjoxNzkzNjE0Mjc4LCJqdGkiOiI2YmM0ZjM5NzNlMjM0MTQzY2E3MGY0N2EzYzg1MGMyMiJ9.SNQBtyEJf8IBV1s-Wpz0190EPJX4rbr6xvBjx22HNaI
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

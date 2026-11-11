@@ -1,0 +1,35 @@
+info:
+  name: Update Theme [admin]
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/themes/:id"
+  headers:
+    - name: Content-Type
+      value: application/json
+  params:
+    - name: id
+      value: 003b6454-9c89-4355-8ef8-8c39c0c69e8f
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+      	"name": "Aurora Midnight",
+      	"thumbnail_url": "placeholder.png",
+      	"price": 198000,
+      	"tag": "dark-luxury",
+      	"is_active": true
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzkzNTA4MzY4LCJuYmYiOjE3OTM1MDc0NjgsImlhdCI6MTc5MzUwNzQ2OCwianRpIjoiY2IxY2RiMjVkZTAxNTIyZmUyNmZmMTZkNTRiMTEzMTMifQ.fjohZ6A6lfA9Ki4ZtJpt_X8tJ5m_tDlHl-jFVMuSh0o
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

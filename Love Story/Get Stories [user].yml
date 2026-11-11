@@ -1,0 +1,22 @@
+info:
+  name: Get Stories [user]
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/stories?invitation_id=68ac9a9f-a780-4464-9ce4-2cdf071ec486"
+  params:
+    - name: invitation_id
+      value: 68ac9a9f-a780-4464-9ce4-2cdf071ec486
+      type: query
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2Nzc5NDAsIm5iZiI6MTc5MzY3NzA0MCwiaWF0IjoxNzkzNjc3MDQwLCJqdGkiOiI4MjhjZWRiN2JhMmZkZDZkZWE4ZmM4NjNkMGQ0NmE5YyJ9.1MB4ocDtHm1jevMg7Id2j7AccCZwqLKCMimqL8g_QAk
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
