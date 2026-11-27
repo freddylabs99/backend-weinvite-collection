@@ -1,18 +1,18 @@
 info:
   name: Delete Guest [user]
   type: http
-  seq: 2
+  seq: 3
 
 http:
   method: DELETE
   url: "{{baseUrl}}/api/v1/guests/:id"
   params:
     - name: id
-      value: 77334903-8ec3-44f1-a2af-9a2d46408064
+      value: be7a51b1-dc28-4f8e-98c6-a394cb6ad1f4
       type: path
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJkODI2Zjc2OS04Mjc3LTRkMjgtODhjMC00MjE4M2FiZjYwODciLCJleHAiOjE3OTM1MTA4NTksIm5iZiI6MTc5MzUwOTk1OSwiaWF0IjoxNzkzNTA5OTU5LCJqdGkiOiJjYzRlZmQ5N2MwOGNhZjA1YThiYjY4ODRmZjUwZTE3ZCJ9.fk7azJ0ISwxtL89IjV75aqsvAsVOfLHzcAh8ERJoZpI
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTUzNTI1MDAsIm5iZiI6MTc5NTM1MTYwMCwiaWF0IjoxNzk1MzUxNjAwLCJqdGkiOiJjMTVmY2UxOWFiMGFkZjkyNGJhYTIzYTY5OTA3ZWJhMCJ9.So7G0TEtKwTuaCCGqAf5tdN_yTF3kdT2yYQW29HQulQ
 
 settings:
   encodeUrl: true

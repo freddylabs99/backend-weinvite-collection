@@ -13,12 +13,9 @@ http:
     type: json
     data: |-
       {
-      	"slug": "ani-budi",
-      	"guest_name": "Nizar Marifat",
-      	"message": "Semoga samawa!",
-      	"guest_slug": "nizar-marifat",
-      	"status": "attending",
-      	"pax": 1
+        "slug": "ani-budi",
+        "guest_name": "Maman",
+        "message": "Semoga samawa!"
       }
 
 settings:

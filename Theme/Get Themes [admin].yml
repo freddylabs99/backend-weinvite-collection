@@ -23,7 +23,7 @@ http:
       disabled: true
   auth:
     type: bearer
-    token: "{% response 'body', 'req_8da7cf009b83438e894cab4a2432b243', 'b64::JC5kYXRhLnRva2Vucy5hY2Nlc3NfdG9rZW4=::46b', 'never', 60 %}"
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzk1MzQ4Nzg3LCJuYmYiOjE3OTUzNDc4ODcsImlhdCI6MTc5NTM0Nzg4NywianRpIjoiNDFkODg3YWJkMzU2ZjE5NmE4NTJjNTFhMmZiYWFlZGEifQ.Jta4Izzq5RKWiNBT7yB1MJtNmpN_mnD66MDlfsMZMuc
 
 settings:
   encodeUrl: true

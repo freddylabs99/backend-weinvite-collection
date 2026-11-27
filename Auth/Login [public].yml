@@ -13,8 +13,8 @@ http:
     type: json
     data: |-
       {
-        "email": "sriwahyuniassami@example.com",
-        "password": "12345678"
+        "email": "freddy@example.com",
+        "password": "rahasia123"
       }
 
 settings:

@@ -11,21 +11,23 @@ http:
       value: application/json
   params:
     - name: id
-      value: 003b6454-9c89-4355-8ef8-8c39c0c69e8f
+      value: a4980f71-826f-4773-8455-e358dab159b6
       type: path
   body:
     type: json
     data: |-
       {
-      	"name": "Aurora Midnight",
-      	"thumbnail_url": "placeholder.png",
-      	"price": 198000,
-      	"tag": "dark-luxury",
-      	"is_active": true
+        "name": "Sage Green Botanical 2026",
+        "thumbnail_url": "placeholder.png",
+        "thumbnail_mobile_url": "placeholder-mobile.png",
+        "thumbnail_tab_url": "placeholder-tab.png",
+        "price": 198000,
+        "tag": "tropical-boho",
+        "is_active": true
       }
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzkzNTA4MzY4LCJuYmYiOjE3OTM1MDc0NjgsImlhdCI6MTc5MzUwNzQ2OCwianRpIjoiY2IxY2RiMjVkZTAxNTIyZmUyNmZmMTZkNTRiMTEzMTMifQ.fjohZ6A6lfA9Ki4ZtJpt_X8tJ5m_tDlHl-jFVMuSh0o
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzk1MzQ4Nzg3LCJuYmYiOjE3OTUzNDc4ODcsImlhdCI6MTc5NTM0Nzg4NywianRpIjoiNDFkODg3YWJkMzU2ZjE5NmE4NTJjNTFhMmZiYWFlZGEifQ.Jta4Izzq5RKWiNBT7yB1MJtNmpN_mnD66MDlfsMZMuc
 
 settings:
   encodeUrl: true

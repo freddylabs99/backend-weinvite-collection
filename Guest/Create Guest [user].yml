@@ -1,7 +1,7 @@
 info:
   name: Create Guest [user]
   type: http
-  seq: 3
+  seq: 1
 
 http:
   method: POST
@@ -13,12 +13,12 @@ http:
     type: json
     data: |-
       {
-        "invitation_id": "68ac9a9f-a780-4464-9ce4-2cdf071ec486",
-        "name": "Doni Setiyawan"
+        "invitation_id": "316eac9e-a95e-4bb4-b2a0-ee43cc1c7f37",
+        "name": "Muhammad Nizar Marifat"
       }
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJiMWVmMjc4YS01ZWU0LTQzNTQtOTczYi00YTFhOWQ0YTYzNWEiLCJleHAiOjE3OTM2NzUyNzAsIm5iZiI6MTc5MzY3NDM3MCwiaWF0IjoxNzkzNjc0MzcwLCJqdGkiOiJhNTM1ZGM3MzJjYzg3ZGJjMWE4MGY5NTVmMWE2MDlhMyJ9.VptiDdADwuShL03q7taQ-9moK4Zb2ysdFxO7UoLH1nw
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTUzNTI1MDAsIm5iZiI6MTc5NTM1MTYwMCwiaWF0IjoxNzk1MzUxNjAwLCJqdGkiOiJjMTVmY2UxOWFiMGFkZjkyNGJhYTIzYTY5OTA3ZWJhMCJ9.So7G0TEtKwTuaCCGqAf5tdN_yTF3kdT2yYQW29HQulQ
 
 settings:
   encodeUrl: true

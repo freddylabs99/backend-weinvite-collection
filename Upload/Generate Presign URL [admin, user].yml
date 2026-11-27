@@ -13,11 +13,11 @@ http:
     type: json
     data: |-
       {
-      	"content_type": "image/png"
+        "content_type": "image/png"
       }
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTM0NTkxNjQsIm5iZiI6MTc5MzQ1ODI2NCwiaWF0IjoxNzkzNDU4MjY0LCJqdGkiOiI4MmRiNDI4OGU1N2E5NDVhMTEyMTA0NDk2OWY1MTljNSJ9.R_e8cVjY9MPJgAavnZXYuu2BuS6GEW_Z_4c-hDgwtDo
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzk1NDkzNzE5LCJuYmYiOjE3OTU0OTI4MTksImlhdCI6MTc5NTQ5MjgxOSwianRpIjoiN2M5Yzk3NzRkYWJhOTBkOTUxZGQ2YWQyOWU0ZTdmZTkifQ.2ZsHxBISvrZrbwUTy_VEjj5w__apZoP1YLkbq7PA0ic
 
 settings:
   encodeUrl: true
