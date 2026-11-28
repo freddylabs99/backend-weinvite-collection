@@ -13,9 +13,9 @@ http:
     type: json
     data: |-
       {
-      	"name": "Freddy",
-      	"email": "freddy@example.com",
-      	"password": "rahasia123"
+        "name": "Muhammad Nizar Marifat",
+        "email": "nizarmarifat253@gmail.com",
+        "password": "Bismillah26#"
       }
 
 settings:

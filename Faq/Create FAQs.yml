@@ -1,0 +1,25 @@
+info:
+  name: Create FAQs
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/faqs"
+  body:
+    type: json
+    data: |-
+      {
+        "invitation_id": "316eac9e-a95e-4bb4-b2a0-ee43cc1c7f37",
+        "question": "Ini contoh pertanyaan?",
+        "answer": "Ini jawabannya",
+        "sort_order": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

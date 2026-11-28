@@ -1,0 +1,9 @@
+info:
+  name: Faq
+  type: folder
+  seq: 14
+
+request:
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI3NjA3ZDY4Yy1jYTEwLTQyYTgtYWE4My1jODc2YmI1NmI3N2IiLCJleHAiOjE3OTU4NjU0NDcsIm5iZiI6MTc5NTg2NDU0NywiaWF0IjoxNzk1ODY0NTQ3LCJqdGkiOiJjMzBiYjA5YjA0YWFkNWQ3YTc4YjQ4YTMyNDk5OGY3YSJ9.mwy6n-Gb4eMCT8ybWqx9kElc9HGlYcfElzCN8dgOcoM

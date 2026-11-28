@@ -1,0 +1,20 @@
+info:
+  name: Delete FAQs
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/v1/faqs/:id"
+  params:
+    - name: id
+      value: 6b62bfa4-c073-43cb-8b7e-7f562d2c71aa
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
