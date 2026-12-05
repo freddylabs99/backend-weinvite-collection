@@ -13,11 +13,11 @@ http:
     type: json
     data: |-
       {
-        "theme_id": "c1d77b06-a25a-4e1e-a825-a638ab72b537",
-        "customer_name": "Sri Wahyuni Assami",
-        "email": "sriwahyuniassami@example.com",
+        "theme_id": "003b6454-9c89-4355-8ef8-8c39c0c69e8f",
+        "customer_name": "Fadhil Muhammad",
+        "email": "fadhil.muh@example.com",
         "whatsapp": "628123456789",
-        "referral_code": "WDNGDN"
+        "referral_code": null
       }
 
 settings:

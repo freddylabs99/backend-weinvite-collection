@@ -1,7 +1,7 @@
 info:
   name: Login [public]
   type: http
-  seq: 2
+  seq: 1
 
 http:
   method: POST
@@ -13,8 +13,8 @@ http:
     type: json
     data: |-
       {
-        "email": "jane.doe@example.com",
-        "password": "12345678"
+        "email": "fredianto2405@gmail.com",
+        "password": "@@frd2026^^"
       }
 
 settings:
