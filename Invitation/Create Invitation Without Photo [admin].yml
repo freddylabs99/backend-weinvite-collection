@@ -1,0 +1,61 @@
+info:
+  name: Create Invitation Without Photo [admin]
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/admin/invitations"
+  body:
+    type: json
+    data: |-
+      {
+        "theme_id": "003b6454-9c89-4355-8ef8-8c39c0c69e8f",
+        "slug": "test-test",
+        "groom_name": "Test",
+        "groom_nickname": "Test",
+        "groom_info": "Anak Pertama dari Bapak Test dan Ibu Test",
+        "bride_name": "Test 2",
+        "bride_nickname": "Test",
+        "bride_info": "Anak Bungsu dari Bapak Test dan Ibu Test",
+        "music_url": null,
+        "quote_preset": null,
+        "is_published": false,
+        "events": [
+          {
+            "name": "Akad Nikah",
+            "start_time": "2026-12-13T09:00:00+07:00",
+            "end_time": "2026-12-13T09:00:00+07:00",
+            "location_name": "Test",
+            "location_address": "Test",
+            "location_url": "https://maps.google.com",
+            "sort_order": 1
+          }
+        ],
+        "gifts": [
+          {
+            "account_name": "Test",
+            "account_number": "1234 5678 9001",
+            "on_behalf_of": "Test",
+            "sort_order": 1
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Test",
+            "answer": "Test",
+            "sort_order": 1,
+            "is_published": false
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzk2NDYzNzkzLCJuYmYiOjE3OTY0NjI4OTMsImlhdCI6MTc5NjQ2Mjg5MywianRpIjoiNjFiZWExYmRmMmE5MTEzOTlkNGJkMmU4NzFjMWVlZjgifQ.5iGXqlGkXJzXR9HVqzsd-w-gYIKTr9LLwxBfgz3gmXQ
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
