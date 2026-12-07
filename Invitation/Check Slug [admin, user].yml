@@ -1,0 +1,26 @@
+info:
+  name: Check Slug [admin, user]
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/invitations/check-slug?slug=golden-hour"
+  params:
+    - name: slug
+      value: golden-hour
+      type: query
+    - name: exclude_id
+      value: cb5652d4-a927-4839-a99e-f61ba1eb6f2c
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI2MzkzYjgwMC02YzdhLTQ5ZTItYjI5OC0yNzUzMjEwYjY2Y2YiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI2MzkzYjgwMC02YzdhLTQ5ZTItYjI5OC0yNzUzMjEwYjY2Y2YiLCJleHAiOjE3OTY1Njc1NzksIm5iZiI6MTc5NjU2NjY3OSwiaWF0IjoxNzk2NTY2Njc5LCJqdGkiOiJkOTZlNTVlYzFjYzE2YzM4YjNiOWQ4ZjVmOGMwZWRlZSJ9.PyaQEBgxg01gYMpV3If3kSs-L-Z3bOzfstIjpUdBlj0
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

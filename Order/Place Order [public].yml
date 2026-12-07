@@ -14,10 +14,11 @@ http:
     data: |-
       {
         "theme_id": "003b6454-9c89-4355-8ef8-8c39c0c69e8f",
-        "customer_name": "Fadhil Muhammad",
-        "email": "fadhil.muh@example.com",
-        "whatsapp": "628123456789",
-        "referral_code": null
+        "customer_name": "Fredianto",
+        "email": "fredianto2405@gmail.com",
+        "whatsapp": "6281228150944",
+        "referral_code": null,
+        "add_ons": null
       }
 
 settings:

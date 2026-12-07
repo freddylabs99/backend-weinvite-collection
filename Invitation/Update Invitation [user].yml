@@ -11,29 +11,31 @@ http:
       value: application/json
   params:
     - name: id
-      value: 577b98e7-b79d-41a0-a28d-146c1d132fd9
+      value: ddbf09f5-1979-4c67-b3cc-47e2a334f6db
       type: path
   body:
     type: json
     data: |-
       {
-        "slug": "eren-mikasa",
-        "groom_name": "Eren Yeager 2",
-        "groom_nickname": "Eren",
-        "groom_info": "Bapak Eren",
+        "slug": "hp-elitebook",
+        "groom_name": "HP",
+        "groom_nickname": "HP",
+        "groom_info": "Putra Pertama dari Bapak X dan Ibu Y",
         "groom_photo_url": "https://api.storage.freddylabs.my.id/weinvite/uploads/e36b7a53-1a14-4748-897d-bae37ae6f7ad/50d45ca2e6cb04777d6a7282e8e232fc.png",
-        "bride_name": "Mikasa Ackerman",
-        "bride_nickname": "Mikasa",
-        "bride_info": "Bapak Mikasa",
+        "bride_name": "Elitebook",
+        "bride_nickname": "Elite",
+        "bride_info": "Putri Kedua dari Bapak A dan Ibu B",
         "bride_photo_url": "https://api.storage.freddylabs.my.id/weinvite/uploads/e36b7a53-1a14-4748-897d-bae37ae6f7ad/96a986ac9029491e44dc045423689bd2.jpg",
         "cover_photo_url": "https://api.storage.freddylabs.my.id/weinvite/uploads/e36b7a53-1a14-4748-897d-bae37ae6f7ad/0c9539f597b6c3f336c4e07ceff4992d.png",
         "music_url": "https://api.storage.freddylabs.my.id/weinvite/uploads/e36b7a53-1a14-4748-897d-bae37ae6f7ad/fff39fa061082ff4c99e87b88a74f550.mp3",
         "quote_preset": "buddha-anguttara-nikaya",
-        "is_published": true
+        "is_published": true,
+        "groom_social_link": "https://instagram.com/freddylabs_",
+        "bride_social_link": "https://instagram.com/freddxant"
       }
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiJlMzZiN2E1My0xYTE0LTQ3NDgtODk3ZC1iYWUzN2FlNmY3YWQiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiJlMzZiN2E1My0xYTE0LTQ3NDgtODk3ZC1iYWUzN2FlNmY3YWQiLCJleHAiOjE3OTU4NTY2MDQsIm5iZiI6MTc5NTg1NTcwNCwiaWF0IjoxNzk1ODU1NzA0LCJqdGkiOiIyYTQyMjg4M2Y5OGM0OTgwODE4MjU0OWNmN2ZmMjg4YyJ9.CFR9RORCyPSVDtcgyxmqNQWjMs6ToNNDjVlE9Fba3ew
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI2MzkzYjgwMC02YzdhLTQ5ZTItYjI5OC0yNzUzMjEwYjY2Y2YiLCJyb2xlIjoidXNlciIsInR5cCI6ImFjY2VzcyIsImlzcyI6ImZyZWRkeWxhYnMubXkuaWQiLCJzdWIiOiI2MzkzYjgwMC02YzdhLTQ5ZTItYjI5OC0yNzUzMjEwYjY2Y2YiLCJleHAiOjE3OTY1NjM3NTYsIm5iZiI6MTc5NjU2Mjg1NiwiaWF0IjoxNzk2NTYyODU2LCJqdGkiOiI2YTQzMDkwZDJhNmMzYjY5NjIyZTUyMzg1MDk2ZTIzYSJ9.g5QTfCKEFjSum4yPTPLk5--Qpd3cVN8tCNXgsrE5V8Y
 
 settings:
   encodeUrl: true

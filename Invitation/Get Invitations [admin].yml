@@ -5,7 +5,22 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/api/v1/admin/invitations"
+  url: "{{baseUrl}}/api/v1/admin/invitations?page=1&per_page=10"
+  params:
+    - name: page
+      value: "1"
+      type: query
+    - name: per_page
+      value: "10"
+      type: query
+    - name: search
+      value: ""
+      type: query
+      disabled: true
+    - name: is_published
+      value: ""
+      type: query
+      disabled: true
   auth:
     type: bearer
     token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIzYjk0Y2U2ZC01ZjAxLTQ3YmEtOWI3MC1lMWIwYTZjMzMwYWEiLCJyb2xlIjoiYWRtaW4iLCJ0eXAiOiJhY2Nlc3MiLCJpc3MiOiJmcmVkZHlsYWJzLm15LmlkIiwic3ViIjoiM2I5NGNlNmQtNWYwMS00N2JhLTliNzAtZTFiMGE2YzMzMGFhIiwiZXhwIjoxNzk2NDYzNzkzLCJuYmYiOjE3OTY0NjI4OTMsImlhdCI6MTc5NjQ2Mjg5MywianRpIjoiNjFiZWExYmRmMmE5MTEzOTlkNGJkMmU4NzFjMWVlZjgifQ.5iGXqlGkXJzXR9HVqzsd-w-gYIKTr9LLwxBfgz3gmXQ

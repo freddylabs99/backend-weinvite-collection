@@ -13,9 +13,10 @@ http:
     type: json
     data: |-
       {
-        "slug": "ani-budi",
-        "guest_name": "Maman",
-        "message": "Semoga samawa!"
+        "slug": "golden-hour",
+        "guest_name": "Lorem",
+        "message": "Test lagi bre...",
+        "attendance_status": "not_attending"
       }
 
 settings:

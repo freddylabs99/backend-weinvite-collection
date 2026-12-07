@@ -8,7 +8,7 @@ http:
   url: "{{baseUrl}}/api/v1/public/wishes/:slug"
   params:
     - name: slug
-      value: ani-budi
+      value: golden-hour
       type: path
 
 settings:
